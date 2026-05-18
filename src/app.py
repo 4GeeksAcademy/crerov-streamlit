@@ -9,7 +9,7 @@ import pandas as pd
 # Load the trained model
 # Note: Because the model was trained using StandardScaler internally, 
 # joblib loads the complete pipeline architecture.
-model = joblib.load("/workspaces/crerov-streamlit/models/linear-regression.pkl")
+model = joblib.load("models/linear-regression.pkl")
 
 # App configuration
 st.set_page_config(
